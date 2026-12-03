@@ -1,0 +1,395 @@
+{
+  "claim_form_00.pdf": {
+    "document_type": "claim_form",
+    "patient_name": "Elena Petrova",
+    "patient_dob": "1988-07-27",
+    "member_id": "MBR5708787",
+    "provider_name": "Summit General Hospital",
+    "claim_number": "CLM-859023",
+    "date_of_service": "2025-07-11",
+    "diagnosis_codes": [
+      "I50.9",
+      "E11.9"
+    ],
+    "procedure_codes": [
+      "80053",
+      "99285",
+      "93000"
+    ],
+    "line_items": [
+      {
+        "description": "Comprehensive metabolic panel",
+        "code": "80053",
+        "amount": 62.5
+      },
+      {
+        "description": "Emergency department visit, high complexity",
+        "code": "99285",
+        "amount": 612.4
+      },
+      {
+        "description": "Electrocardiogram, complete",
+        "code": "93000",
+        "amount": 89.0
+      }
+    ],
+    "total_amount": 763.9,
+    "currency": "USD"
+  },
+  "claim_form_01.pdf": {
+    "document_type": "claim_form",
+    "patient_name": "Priya Raman",
+    "patient_dob": "1985-02-14",
+    "member_id": "MBR8780250",
+    "provider_name": "Riverside Medical Center",
+    "claim_number": "CLM-849112",
+    "date_of_service": "2025-01-27",
+    "diagnosis_codes": [
+      "M54.50",
+      "I50.9"
+    ],
+    "procedure_codes": [
+      "93000",
+      "80053",
+      "99285"
+    ],
+    "line_items": [
+      {
+        "description": "Electrocardiogram, complete",
+        "code": "93000",
+        "amount": 89.0
+      },
+      {
+        "description": "Comprehensive metabolic panel",
+        "code": "80053",
+        "amount": 62.5
+      },
+      {
+        "description": "Emergency department visit, high complexity",
+        "code": "99285",
+        "amount": 612.4
+      }
+    ],
+    "total_amount": 763.9,
+    "currency": "USD"
+  },
+  "claim_form_02.pdf": {
+    "document_type": "claim_form",
+    "patient_name": "Daniel Okafor",
+    "patient_dob": "1990-11-02",
+    "member_id": null,
+    "provider_name": "Summit General Hospital",
+    "claim_number": "CLM-212770",
+    "date_of_service": "2026-02-08",
+    "diagnosis_codes": [
+      "I50.9"
+    ],
+    "procedure_codes": [
+      "93000",
+      "36415"
+    ],
+    "line_items": [
+      {
+        "description": "Electrocardiogram, complete",
+        "code": "93000",
+        "amount": 89.0
+      },
+      {
+        "description": "Venipuncture",
+        "code": "36415",
+        "amount": 14.25
+      }
+    ],
+    "total_amount": 103.25,
+    "currency": "USD"
+  },
+  "claim_form_03.pdf": {
+    "document_type": "claim_form",
+    "patient_name": "Elena Petrova",
+    "patient_dob": "1988-07-27",
+    "member_id": "MBR1020290",
+    "provider_name": "Cedar Valley Family Clinic",
+    "claim_number": "CLM-912820",
+    "date_of_service": "2026-01-29",
+    "diagnosis_codes": [],
+    "procedure_codes": [
+      "71046"
+    ],
+    "line_items": [
+      {
+        "description": "Chest X-ray, two views",
+        "code": "71046",
+        "amount": 118.75
+      }
+    ],
+    "total_amount": 118.75,
+    "currency": "USD"
+  },
+  "discharge_summary_04.pdf": {
+    "document_type": "discharge_summary",
+    "patient_name": "Michael OBrien",
+    "patient_dob": "1964-01-05",
+    "member_id": "MBR2950676",
+    "provider_name": "Riverside Medical Center",
+    "claim_number": "CLM-844908",
+    "date_of_service": "2026-05-27",
+    "diagnosis_codes": [
+      "J18.9"
+    ],
+    "procedure_codes": [
+      "71046",
+      "93000",
+      "99213"
+    ],
+    "line_items": [
+      {
+        "description": "Chest X-ray, two views",
+        "code": "71046",
+        "amount": 118.75
+      },
+      {
+        "description": "Electrocardiogram, complete",
+        "code": "93000",
+        "amount": 89.0
+      },
+      {
+        "description": "Office visit, established patient",
+        "code": "99213",
+        "amount": 145.0
+      }
+    ],
+    "total_amount": 352.75,
+    "currency": "USD"
+  },
+  "discharge_summary_05.pdf": {
+    "document_type": "discharge_summary",
+    "patient_name": "Aisha Rahman",
+    "patient_dob": null,
+    "member_id": "MBR9410915",
+    "provider_name": "Cedar Valley Family Clinic",
+    "claim_number": "CLM-220102",
+    "date_of_service": "2026-02-02",
+    "diagnosis_codes": [
+      "E11.9"
+    ],
+    "procedure_codes": [
+      "93000"
+    ],
+    "line_items": [
+      {
+        "description": "Electrocardiogram, complete",
+        "code": "93000",
+        "amount": 89.0
+      }
+    ],
+    "total_amount": 89.0,
+    "currency": "USD"
+  },
+  "lab_report_06.pdf": {
+    "document_type": "lab_report",
+    "patient_name": "Daniel Okafor",
+    "patient_dob": "1990-11-02",
+    "member_id": "MBR3289989",
+    "provider_name": "Riverside Medical Center",
+    "claim_number": "CLM-937882",
+    "date_of_service": "2026-08-22",
+    "diagnosis_codes": [],
+    "procedure_codes": [
+      "71046"
+    ],
+    "line_items": [
+      {
+        "description": "Chest X-ray, two views",
+        "code": "71046",
+        "amount": 118.75
+      }
+    ],
+    "total_amount": 118.75,
+    "currency": "USD"
+  },
+  "lab_report_07.pdf": {
+    "document_type": "lab_report",
+    "patient_name": "Robert Kim",
+    "patient_dob": "1971-12-18",
+    "member_id": "MBR7862831",
+    "provider_name": null,
+    "claim_number": "CLM-724853",
+    "date_of_service": "2026-03-24",
+    "diagnosis_codes": [],
+    "procedure_codes": [
+      "99213",
+      "99285",
+      "36415"
+    ],
+    "line_items": [
+      {
+        "description": "Office visit, established patient",
+        "code": "99213",
+        "amount": 145.0
+      },
+      {
+        "description": "Emergency department visit, high complexity",
+        "code": "99285",
+        "amount": 612.4
+      },
+      {
+        "description": "Venipuncture",
+        "code": "36415",
+        "amount": 14.25
+      }
+    ],
+    "total_amount": 771.65,
+    "currency": "USD"
+  },
+  "invoice_08.pdf": {
+    "document_type": "invoice",
+    "patient_name": "Michael OBrien",
+    "patient_dob": "1964-01-05",
+    "member_id": "MBR7484198",
+    "provider_name": "Cedar Valley Family Clinic",
+    "claim_number": "CLM-621170",
+    "date_of_service": "2026-04-17",
+    "diagnosis_codes": [],
+    "procedure_codes": [
+      "36415"
+    ],
+    "line_items": [
+      {
+        "description": "Venipuncture",
+        "code": "36415",
+        "amount": 14.25
+      }
+    ],
+    "total_amount": 14.25,
+    "currency": "USD"
+  },
+  "invoice_09.pdf": {
+    "document_type": "invoice",
+    "patient_name": "Daniel Okafor",
+    "patient_dob": "1990-11-02",
+    "member_id": "MBR8759679",
+    "provider_name": "Cedar Valley Family Clinic",
+    "claim_number": "CLM-508280",
+    "date_of_service": "2025-09-13",
+    "diagnosis_codes": [],
+    "procedure_codes": [
+      "36415",
+      "71046"
+    ],
+    "line_items": [
+      {
+        "description": "Venipuncture",
+        "code": "36415",
+        "amount": 14.25
+      },
+      {
+        "description": "Chest X-ray, two views",
+        "code": "71046",
+        "amount": 118.75
+      }
+    ],
+    "total_amount": 168.0,
+    "currency": "USD"
+  },
+  "claim_form_10.pdf": {
+    "document_type": "claim_form",
+    "patient_name": "Maria Gonzalez",
+    "patient_dob": "1979-06-21",
+    "member_id": "MBR9838493",
+    "provider_name": "Summit General Hospital",
+    "claim_number": null,
+    "date_of_service": "2025-08-23",
+    "diagnosis_codes": [
+      "E11.9"
+    ],
+    "procedure_codes": [
+      "71046",
+      "99213"
+    ],
+    "line_items": [
+      {
+        "description": "Chest X-ray, two views",
+        "code": "71046",
+        "amount": 118.75
+      },
+      {
+        "description": "Office visit, established patient",
+        "code": "99213",
+        "amount": 145.0
+      }
+    ],
+    "total_amount": 263.75,
+    "currency": "USD"
+  },
+  "invoice_11.pdf": {
+    "document_type": "invoice",
+    "patient_name": "Michael OBrien",
+    "patient_dob": "1964-01-05",
+    "member_id": "MBR6160545",
+    "provider_name": "Summit General Hospital",
+    "claim_number": null,
+    "date_of_service": "2025-06-25",
+    "diagnosis_codes": [],
+    "procedure_codes": [
+      "36415",
+      "99213",
+      "80053"
+    ],
+    "line_items": [
+      {
+        "description": "Venipuncture",
+        "code": "36415",
+        "amount": 14.25
+      },
+      {
+        "description": "Office visit, established patient",
+        "code": "99213",
+        "amount": 145.0
+      },
+      {
+        "description": "Comprehensive metabolic panel",
+        "code": "80053",
+        "amount": 62.5
+      }
+    ],
+    "total_amount": 221.75,
+    "currency": "USD"
+  },
+  "claim_form_00_resubmitted.pdf": {
+    "document_type": "claim_form",
+    "patient_name": "Elena Petrova",
+    "patient_dob": "1988-07-27",
+    "member_id": "MBR5708787",
+    "provider_name": "Summit General Hospital",
+    "claim_number": "CLM-859023",
+    "date_of_service": "2025-07-11",
+    "diagnosis_codes": [
+      "I50.9",
+      "E11.9"
+    ],
+    "procedure_codes": [
+      "80053",
+      "99285",
+      "93000"
+    ],
+    "line_items": [
+      {
+        "description": "Comprehensive metabolic panel",
+        "code": "80053",
+        "amount": 62.5
+      },
+      {
+        "description": "Emergency department visit, high complexity",
+        "code": "99285",
+        "amount": 612.4
+      },
+      {
+        "description": "Electrocardiogram, complete",
+        "code": "93000",
+        "amount": 89.0
+      }
+    ],
+    "total_amount": 763.9,
+    "currency": "USD"
+  }
+}

@@ -1,0 +1,14 @@
+# Local or single-server deployment:  docker compose up --build
+# The GEMINI_API_KEY is read from your .env file (Compose loads it automatically).
+services:
+  claimsense:
+    build: .
+    image: claimsense-ai:latest
+    ports:
+      - "8501:8501"
+    environment:
+      GEMINI_API_KEY: ${GEMINI_API_KEY:?Set GEMINI_API_KEY in .env}
+      GEMINI_MODEL: ${GEMINI_MODEL:-gemini-2.5-flash}
+      AMOUNT_TOLERANCE: ${AMOUNT_TOLERANCE:-0.01}
+      DUPLICATE_NAME_THRESHOLD: ${DUPLICATE_NAME_THRESHOLD:-0.9}
+    restart: unless-stopped
